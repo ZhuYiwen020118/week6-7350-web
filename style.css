@@ -1,0 +1,36 @@
+  h2:hover
+        {
+            color: rgb(255, 0, 0);
+            font-size: 30px;
+        }  /* 给h2标签设置红色文字和字体大小 */
+
+        .standout 
+        {
+            color: rgb(0, 0, 255);
+            font-size: 30px;
+        }  /* 给类名为standout的元素设置蓝色文字和字体大小 */
+
+        .image1:hover
+        {
+        border-radius: 50%;
+        }  /* 给类名为image1的元素设置圆形边框 */
+
+        .image2:hover
+        {
+        border-radius: 30px;
+        }  /* 给类名为image2的元素设置圆角边框 */           
+
+        .image3:hover
+        {
+        opacity: 0.1;
+        }  /* 给类名为image3的元素设置透明度 */ 
+
+        .image4:hover
+        {
+        filter: grayscale(0.5);
+        }  /* 给类名为image4的元素设置灰度滤镜，降低颜色饱和度 */
+
+        .image5:hover
+        {
+        filter:blur(10px);
+        }  /* 给类名为image5的元素设置模糊效果 */
